@@ -69,6 +69,6 @@ The standalone reproducer included here is a shortened version of the diagnostic
 
 ## Status and licensing
 
-The AUR maintainer has been contacted. Upstream inclusion has not been confirmed. This is an unofficial project, not affiliated with Epson or OpenPrinting.
+Both the AUR package maintainer and Epson have been contacted regarding this issue. Upstream inclusion has not been confirmed. This is an unofficial project, not affiliated with Epson or OpenPrinting.
 
 The source patch and reproducer are provided under GPL-2.0-or-later; see LICENSE. Epson's original source and the AUR packaging retain their respective attribution and licensing. Original package: https://aur.archlinux.org/packages/epson-inkjet-printer-escpr
