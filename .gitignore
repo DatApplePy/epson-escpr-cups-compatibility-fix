@@ -1,0 +1,8 @@
+archlinux/src/
+archlinux/pkg/
+archlinux/*.pkg.tar*
+archlinux/*.src.rpm
+*.raster
+*.escpr
+*.log
+/reproducer/raster-reproducer

@@ -1,0 +1,9 @@
+--- a/src/wrapper.c
++++ b/src/wrapper.c
+@@ -55,5 +55,5 @@
+ int cancel_flg;
+ 
+-#define CUPS_READ_LINE	128
++#define CUPS_READ_LINE 1
+ #define DEBUG_PATH "/tmp/eps_wrapper.txt"
+ 
