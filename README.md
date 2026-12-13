@@ -65,7 +65,7 @@ Lines: 1, requested: 8676, received: 8676
 Lines: 128, requested: 1110528, received: 0
 ```
 
-The standalone reproducer included here is a shortened version of the diagnostic test; its exact output has not yet been independently verified. Each test opens a fresh raster stream.
+The standalone reproducer included here is a shortened version of the diagnostic test. Each test opens a fresh raster stream.
 
 ## Status and licensing
 
